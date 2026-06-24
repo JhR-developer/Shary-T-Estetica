@@ -1,0 +1,73 @@
+* {
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+}
+
+.navbar {
+    background-color: #d3baaa;
+}
+
+.hero {
+    background-image: url("./Assets/images/background1-694aac8e90926.png");
+    text-align: center;
+    height: 33rem;
+    width: 100%;
+}
+
+h2 {
+    text-align: center;
+}
+
+.cover-img {
+    display: inline-block;
+    border: white solid 2px;
+    margin-top: 3rem;
+    width: 100%;
+}
+
+.libre-baskerville {
+  font-family: "Libre Baskerville", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  text-align: center;
+  color: #754724;
+}
+
+.servicios {
+    background-color: #ffeee3;
+}
+
+.title-bg {
+    background-color: #ede3de;
+    border-radius: 5rem;
+}
+
+.card {
+    box-shadow: 10px 10px 30px;
+}
+
+.card-text {
+    color: #ffeee3;
+    text-align: center;
+}
+
+.img-card {
+    opacity: 50%;
+}
+
+
+footer h5 {
+  font-family: "Libre Baskerville", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  text-align: justify;
+  color: white;
+}
+
+footer {
+    color: white;
+}
